@@ -3,8 +3,8 @@ Name: Xiaofen Liu  Andrew ID: xiaofenl
 Game: Wordgram
 
 March 16 ~ March 20
-Finish fundamental architecture of the app
-Finish speed play scene
+Finish fundamental architecture of the app(90%)
+Finish speed play scene(70%)
 
 March 23 ~ March 27
  Finish hangman play scene
